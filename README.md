@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Suraj Karki 👋
 
-<!--
-**xFuture-2027/xFuture-2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity and cloud-focused Master's student based in Sydney, Australia.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Master of Information Technology (Cyber Security)
+- 🏙️ City of Sydney ISLA Ambassador (IT Support)
+- ☁️ AWS Academy Cloud Foundations
+- 🐍 Python developer with an interest in security automation
+- 🛡️ Building skills in SOC, SIEM, Cloud Security, Active Directory and Incident Response
+- 🎯 Seeking Cyber Security Internship and Graduate Opportunities in Australia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Microsoft Sentinel
+- Splunk
+- Azure Security
+- AWS Security
+- Linux & Active Directory
+- Threat Detection & Incident Response
+
+## 📌 2026 Goals
+- Build 10 high-quality cybersecurity projects
+- Earn Security+ and Microsoft certifications
+- Secure an Australian Cyber Security internship
+- Graduate into a Cyber Security Analyst or SOC Analyst role
+
+> Thanks for visiting my profile! More projects are coming soon.
